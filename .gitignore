@@ -1,2 +1,10 @@
 __pycache__/
 *.pyc
+
+# editor and tooling junk
+.idea/
+.vscode/
+.claude/
+.junie/
+*.swp
+.DS_Store
